@@ -1,11 +1,9 @@
-# How to add a new world
-
-## before we start
+### before we start
 
 - fork the project
 - we will use `my_world` as the world name we want to add
 
-## step 1: add audio files
+### step 1: add audio files
 
 - navigate to `/public/files/`
 - create a unique `my_world` folder
@@ -15,7 +13,7 @@
       - wav
       - ogg
 
-## step 2: describe files
+### step 2: describe files
 
 - navigate to `/src/app/data/files/`
 - create a unique `my_world` folder
@@ -41,7 +39,7 @@ export const files = {
 }
 ```
 
-## step 3: describe levels
+### step 3: describe levels
 
 - navigate to `/src/app/data/worlds/`
 - create a unique `my_world` folder
@@ -74,6 +72,6 @@ export const worlds = {
 }
 ```
 
-## final steps
+### final steps
 
 - create a Pull Request
